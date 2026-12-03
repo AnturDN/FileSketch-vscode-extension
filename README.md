@@ -1,4 +1,5 @@
 FileSketch 📝
+https://marketplace.visualstudio.com/items?itemName=antur-dev.filesketch
 Take high-fidelity, side-by-side visual notes, architectural sketches, and flowcharts directly alongside your active code editor in VS Code.
 
 FileSketch provides a persistent, file-specific infinite whiteboard that automatically switches and saves with your files - without cluttering your workspace.
