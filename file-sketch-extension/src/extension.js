@@ -5,7 +5,6 @@ let activePanel = undefined;
 let currentFileUri = undefined;
 
 function getStorageKey(uri) {
-    
     if (!uri) return 'default';
     const uriStr = uri.toString();
 
