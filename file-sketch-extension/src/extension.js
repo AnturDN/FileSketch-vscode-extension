@@ -672,6 +672,7 @@ function getWebviewContent() {
                 }
                 input.remove(); 
             };
+            
             input.addEventListener('keydown', (e) => {
                 e.stopPropagation();
                 if (e.key === 'Enter') commitText();
